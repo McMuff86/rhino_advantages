@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">cadwork Schreiner × Rhino.Inside</title>
+  <desc id="desc">Abstract placeholder showing integration between cadwork and Rhino.Inside</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <rect x="120" y="220" width="380" height="260" rx="18" fill="#0f1526" stroke="#1d2840"/>
+  <rect x="700" y="220" width="380" height="260" rx="18" fill="#0f1526" stroke="#1d2840"/>
+  <path d="M500 350 H700" stroke="url(#g)" stroke-width="14"/>
+  <text x="310" y="360" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="40" fill="#e9eefc">cadwork</text>
+  <text x="890" y="360" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="40" fill="#e9eefc">Rhino.Inside</text>
+  <text x="600" y="560" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="28" fill="#9fb0d6">Schreinerei • JTC • CNC • IFC</text>
+</svg>
+

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">ICD/ITKE wood fibre research placeholder</title>
+  <desc id="desc">Abstract placeholder representing wood fibre robot fabrication</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <g fill="none" stroke="#5ee1ff" opacity="0.45">
+    <path d="M140 420 q 120 -180 240 0 t 240 0 t 240 0 t 240 0" stroke-width="8"/>
+    <path d="M140 470 q 120 -180 240 0 t 240 0 t 240 0 t 240 0" stroke-width="4"/>
+  </g>
+  <text x="600" y="620" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="44" fill="#e9eefc">ICD/ITKE Wood Fibre</text>
+</svg>
+

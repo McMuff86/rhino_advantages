@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">openBIM Schweiz placeholder</title>
+  <desc id="desc">Abstract placeholder representing openBIM Switzerland association</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <rect x="160" y="220" width="880" height="300" rx="24" fill="#0f1526" stroke="#1d2840"/>
+  <text x="600" y="360" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="64" fill="#e9eefc">openBIM</text>
+  <text x="600" y="410" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="28" fill="#9fb0d6">Gemeinsam kommunizieren • gemeinsam kollaborieren</text>
+  <path d="M260 520 H940" stroke="url(#g)" stroke-width="12"/>
+</svg>
+

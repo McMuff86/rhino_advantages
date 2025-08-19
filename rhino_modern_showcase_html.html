@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rhino Innovators – Architektur • Holz • Robotik • Fertigung</title>
+  <style>
+    :root{
+      --bg:#0b1220;--panel:#121a2b;--ink:#e9eefc;--muted:#9fb0d6;--brand:#5ee1ff;--grad1:#6ee7f9;--grad2:#a78bfa;--accent:#30d158;
+      --card:#0f1526;--stroke:#1d2840;--chip:#0d2b3a;--chiptext:#8dd6ff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(1200px 800px at 80% -10%, rgba(167,139,250,.25),transparent 60%),
+                     radial-gradient(900px 600px at -10% 20%, rgba(110,231,249,.18),transparent 50%),
+                     var(--bg);
+         color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.6);backdrop-filter: blur(12px);border-bottom:1px solid var(--stroke)}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{display:flex;gap:10px;align-items:center}
+    .logo-mark{width:28px;height:28px;border-radius:10px;background:linear-gradient(135deg,var(--grad1),var(--grad2));box-shadow:0 10px 30px rgba(167,139,250,.35)}
+    .chip{display:inline-flex;gap:8px;align-items:center;background:var(--chip);color:var(--chiptext);padding:6px 10px;border:1px solid #11455e;border-radius:999px;font-size:12px}
+    .hero{padding:56px 0 24px}
+    .h1{font-size:40px;line-height:1.1;margin:8px 0 14px}
+    .lead{color:var(--muted);font-size:18px;max-width:820px}
+    .cta-row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{display:inline-flex;gap:10px;align-items:center;padding:12px 16px;border-radius:12px;border:1px solid var(--stroke);background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.00));color:var(--ink);cursor:pointer}
+    .btn.primary{background:linear-gradient(135deg,var(--grad1),var(--grad2));color:#08101e;border:none;box-shadow:0 10px 26px rgba(94,225,255,.25)}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+    .card{grid-column:span 12;background:linear-gradient(180deg, rgba(255,255,255,.015), rgba(255,255,255,0));border:1px solid var(--stroke);border-radius:18px;padding:18px}
+    @media(min-width:720px){.card{grid-column:span 6}}
+    @media(min-width:1024px){.card{grid-column:span 4}}
+    .card h3{margin:6px 0 8px;font-size:18px}
+    .card p{color:var(--muted);font-size:14px}
+    .tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;background:#101d34;border:1px solid #1f2d4c;color:#b7c7ea;padding:4px 8px;border-radius:999px;margin:4px 6px 0 0}
+    .thumb{position:relative;height:170px;border-radius:12px;overflow:hidden;border:1px solid var(--stroke);background:#0a1120;margin-bottom:12px}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.1)}
+    .note{color:#9fb0d6;font-size:13px;margin-top:6px}
+    .sect{padding:24px 0}
+    .two{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+    @media(max-width:900px){.two{grid-template-columns:1fr}}
+    footer{border-top:1px solid var(--stroke);color:#7f94c6;padding:18px 0;margin-top:32px}
+    .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+    .kpi .box{background:#0b1529;border:1px solid var(--stroke);border-radius:14px;padding:14px;text-align:center}
+    .kpi .box b{font-size:22px;color:#e9eefc}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo"><div class="logo-mark"></div><strong>Rhino Innovators</strong></div>
+      <span class="chip">OpenBIM • Automatisierung • Robotik</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1 class="h1">Architektur, Holzbau, Robotik & Fertigung – <br/>realisiert mit Rhino • VisualARQ • Grasshopper</h1>
+      <p class="lead">Ein moderner, offener Workflow von der BIM-Datei bis in die Maschine: IFC‑Analyse, regelbasierte Tür‑/Bauteil‑Generierung, Stücklisten, CNC‑Ausleitung – plus Robotik & 3D‑Druck. Diese Seite bündelt Highlights, Use‑Cases und Kollaborationen.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#cases">Projekt‑Highlights ansehen</a>
+        <a class="btn" href="#workflow">Workflow & Kollaboration</a>
+      </div>
+    </section>
+
+    <section id="workflow" class="sect two">
+      <div>
+        <h2>Warum Rhino‑Stack?</h2>
+        <ul class="note">
+          <li><b>Offen & erweiterbar:</b> IFC, STEP, CSV/JSON; Python, C#, Grasshopper.</li>
+          <li><b>BIM‑Brücken:</b> VisualARQ (IFC 2x3/4), Rhino.Inside Revit, Speckle.</li>
+          <li><b>Fertigung:</b> CAM‑Export, CNC‑Postprozessoren, Robotik (KUKA|prc, RoboDK, Robots).</li>
+          <li><b>Automatisierung:</b> Regelwerke/Parametrik statt Klickarbeit; reproduzierbar & testbar.</li>
+        </ul>
+        <div class="kpi">
+          <div class="box"><b>IFC</b><div>2x3 & 4 Workflows</div></div>
+          <div class="box"><b>API</b><div>Python • C# • REST</div></div>
+          <div class="box"><b>→ CNC</b><div>DXF/STEP/Nesting</div></div>
+          <div class="box"><b>Robotik</b><div>KUKA • UR • ABB</div></div>
+        </div>
+      </div>
+      <div class="card" style="grid-column:unset">
+        <h3>Typischer Ablauf</h3>
+        <p class="note">IFC/Grundriss importieren → Türen/Elemente erkennen → Typ/Regeln anwenden → Geometrie generieren → BOM (CSV/JSON) → ERP/CAM Export → optional Robotik/3D‑Druck.</p>
+        <div class="note">Kollaboration: Revit ↔ Rhino (Rhino.Inside), Speckle Streams; Check/Review via Bonsai (BlenderBIM).</div>
+      </div>
+    </section>
+
+    <section id="cases" class="sect">
+      <h2>Projekt‑Highlights & Anwendungsfelder</h2>
+      <div class="grid">
+        <!-- DFAB House -->
+        <article class="card">
+          <div class="thumb"><img alt="DFAB House" src="assets/images/DFAB_HOUSE_09.jpg" loading="lazy"/></div>
+          <h3>DFAB House, Dübendorf (ETH / NCCR Digital Fabrication)</h3>
+          <p>Roboterassistierte Fertigung, 3D‑gedruckte Schalungen (Smart Slab), Mesh‑Mould, präzise Holzbau‑Montage. Rhino/Grasshopper passen ideal zur Parametrik, Simulation & Robotik‑Pfadplanung im Forschungskontext.</p>
+          <div>
+            <span class="tag">Robotik</span><span class="tag">3D‑Druck</span><span class="tag">Holzbau</span><a class="tag" href="https://dfabhouse.ch/" target="_blank" rel="noreferrer">Mehr</a>
+          </div>
+        </article>
+        
+        
+
+        <!-- MX3D Bridge -->
+        <article class="card">
+          <div class="thumb"><img alt="MX3D Bridge" src="assets/images/MX3D_Bridge.jpg" loading="lazy"/></div>
+          <h3>MX3D – 3D‑gedruckte Stahlbrücke, Amsterdam</h3>
+          <p>Metall‑Additive‑Manufacturing mit Industrierobotern (WAAM). Parametrisches Modelling & Pfadplanung profitieren von Rhino/Grasshopper‑Workflows und Sensor‑Feedback.</p>
+          <div>
+            <span class="tag">Metall AM</span><span class="tag">Robotik</span><span class="tag">Stahlbau</span><a class="tag" href="https://mx3d.com/bridge/" target="_blank" rel="noreferrer">Mehr</a>
+          </div>
+        </article>
+
+        <!-- Morpheus Hotel -->
+        <article class="card">
+          <div class="thumb"><img alt="Morpheus Hotel" src="assets/images/morpheus_photo.jpg" loading="lazy"/></div>
+          <h3>Morpheus Hotel (Zaha Hadid Architects)</h3>
+          <p>Freiform‑Exoskelett & komplexe Fassadengeometrien. Rhino/Grasshopper unterstützen die Varianten‑Studien, Panelisierung und Datenübergabe in Fertigung & Montage.</p>
+          <div>
+            <span class="tag">Fassade</span><span class="tag">Freiform</span><a class="tag" href="https://www.zaha-hadid.com/architecture/morpheus-hotel/" target="_blank" rel="noreferrer">Mehr</a>
+          </div>
+        </article>
+
+        <!-- Robotic Timber / Gramazio Kohler (ETH) -->
+        <article class="card">
+          <div class="thumb"><img alt="Robotische Holzfertigung" src="assets/images/ETH_Gramazio_Kohler.jpg" loading="lazy"/></div>
+          <h3>Robotische Holzfertigung (ETH – Gramazio Kohler Research)</h3>
+          <p>Vom Blockhaus‑Robotikaufbau bis totenpräzise montierten Holz‑Aggregaten: Parametrische Reihenfolgen, Greifer‑Simulation, Toleranz‑Strategien – perfekt abbildbar mit Rhino/Grasshopper + KUKA|prc.</p>
+          <div>
+            <span class="tag">Holzbau</span><span class="tag">KUKA|prc</span><a class="tag" href="https://gramaziokohler.arch.ethz.ch/" target="_blank" rel="noreferrer">Mehr</a>
+          </div>
+        </article>
+
+        
+
+        <!-- Marine & Product -->
+        <article class="card">
+          <div class="thumb"><img alt="Marine Design" src="assets/images/marine_design.svg" loading="lazy"/></div>
+          <h3>Marine & Produktdesign</h3>
+          <p>Yacht‑Rümpfe, Interieurs, Freiform‑Komponenten, hochpräzise Flächen – Rhino ist Industriestandard im Surface‑Modelling, inklusive CAM‑Schnittstellen.</p>
+          <div>
+            <span class="tag">Surface</span><span class="tag">CAM</span>
+          </div>
+        </article>
+        
+        <!-- openBIM Schweiz -->
+        <article class="card">
+          <div class="thumb"><img alt="openBIM Schweiz" src="assets/images/open-bim.jpg" loading="lazy"/></div>
+          <h3>openBIM Schweiz – Verband & Whitepaper</h3>
+          <p>Gemeinsam kommunizieren, gemeinsam kollaborieren: Whitepaper und Praxis‑Guides für offene BIM‑Workflows, standardisierte Schnittstellen und effiziente Kollaboration.</p>
+          <div>
+            <span class="tag">OpenBIM</span><span class="tag">IFC</span><span class="tag">Standards</span>
+          </div>
+          <div class="cta-row" style="margin-top:10px">
+            <a class="btn" href="https://openbim.ch/" target="_blank" rel="noreferrer">openBIM.ch</a>
+          </div>
+        </article>
+
+        <!-- cadwork Schreiner × Rhino.Inside -->
+        <article class="card">
+          <div class="thumb"><img alt="cadwork Schreiner × Rhino.Inside" src="assets/images/CAD_Work_pic.jpg" loading="lazy"/></div>
+          <h3>cadwork Schreiner × Rhino.Inside</h3>
+          <p class="note">Durchgängige Schreinerei‑Ketten (JTC/Korpus‑Generator, OptiPanel/Nesting, CNC) lassen sich mit Rhino.Inside erweitern: Parametrische Sonderteile, IFC‑Brücken, Automatisierung via Grasshopper – ergänzt um Beschlag‑Logiken, Listen & Pläne.</p>
+          <div class="cta-row">
+            <a class="btn" href="https://cadwork.swiss/loesungen/schreinerei/" target="_blank" rel="noreferrer">cadwork Schreinerei</a>
+            <a class="btn" href="#workflow">Mehr zu Schnittstellen</a>
+          </div>
+          <div class="note" style="margin-top:6px">Siehe auch: Module wie Rhino Inside, IFC und BIM Manager, Maschine Plattenbearbeitung, OptiPanel.</div>
+        </article>
+
+        <!-- KUKA|prc timber joints -->
+        <article class="card">
+          <div class="thumb"><img alt="Robotische Holzverbindungen" src="assets/images/kuka_parametrische_holzverbindungen.jpg" loading="lazy"/></div>
+          <h3>Robotische Holzverbindungen (KUKA|prc)</h3>
+          <p>Automatisierte Fräs‑ und Bohrprozesse für Schlitz‑/Zapfen‑, Dübel‑ oder Gratverbindungen. Parametrische Ableitung der Bearbeitungen aus dem Modell, inklusive Kollisionsprüfung.</p>
+          <div>
+            <span class="tag">KUKA|prc</span><span class="tag">Holzbau</span><span class="tag">CAM</span>
+          </div>
+          <div class="cta-row" style="margin-top:10px">
+            <a class="btn" href="https://www.kuka.com/de-ch/branchen/loesungsdatenbank/2019/07/icd-holzpavillon-buga" target="_blank" rel="noreferrer">KUKA Case: Holzpavillon (BUGA)</a>
+          </div>
+        </article>
+
+        <!-- Parametric cabinetry -->
+        <article class="card">
+          <div class="thumb"><img alt="Parametric Cabinetry" src="assets/images/parametric_cabinetry.jpg" loading="lazy"/></div>
+          <h3>Parametrische Korpus‑Bibliothek</h3>
+          <p>Schränke, Zargen & Fronten als parametrisierte Bauteile: Regel‑basierte Beschläge, Kanten, Bohrbilder und Beschriftung – mit Export in STEP, DXF/Nesting und optional IFC.</p>
+          <div>
+            <span class="tag">Innenausbau</span><span class="tag">BOM</span><span class="tag">Nesting</span>
+          </div>
+          <div class="cta-row" style="margin-top:10px">
+            <a class="btn" href="https://www.copetedavid.com/" target="_blank" rel="noreferrer">Grasshopper Scripts & Tutorials</a>
+          </div>
+        </article>
+      </div>
+      <p class="note" style="margin-top:10px">Hinweis: Die obigen Beispiele illustrieren typische Rhino/Grasshopper‑Workflows in realen Projekten und Forschung – je nach Team/Partner können zusätzliche Tools beteiligt sein (z. B. Revit, BlenderBIM, RoboDK, proprietäre CAM). Alle Bilder lokal eingebunden; tausche Platzhalter bei Bedarf durch Projektfotos aus.</p>
+    </section>
+
+    <section class="sect">
+      <h2>Was heißt das für Türen, Innenausbau & Metall?</h2>
+      <div class="grid">
+        <div class="card"><h3>Automatisierte Türen aus BIM</h3><p>IfcDoor lesen → Anforderungen interpretieren → Typ generieren (Rhino/Grasshopper) → Beschläge nach Regelwerk platzieren → BOM CSV/JSON → ERP → CNC.</p></div>
+        <div class="card"><h3>Korpus & Zargen</h3><p>Parametrische Bibliotheken für Standard‑ und Sonderfälle, automatisch beschlagt & beschriftet, mit Export in STEP/IFC/Nesting.</p></div>
+        <div class="card"><h3>Metall & Sonderteile</h3><p>Freiform‑Bleche, Tragrahmen, Verschraubungen – datengetrieben erzeugt, mit Zeichnungsableitung & CAM‑Pfaden.</p></div>
+      </div>
+    </section>
+
+    <section class="sect">
+      <div class="grid">
+        <article class="card" style="grid-column: span 12;">
+          <h3>Kollaboration & Schnittstellen</h3>
+          <p class="note">Rhino.Inside Revit • VisualARQ (IFC) • Speckle Streams • Bonsai/BlenderBIM • RoboDK • KUKA|prc • OpenNest • Diverse CAM‑Postprozessoren. Offene Formate sichern Datenhoheit und Zukunftsfähigkeit.</p>
+        </article>
+        
+        
+        
+        <article class="card">
+          <h3>Export & Dokumentation</h3>
+          <p class="note">BOM/Listen (CSV/JSON), DXF/STEP, IFC 2x3/4, Etiketten/QR, sowie Pläne und Zuschnittsbögen – abgestimmt auf ERP/CAM/Shopfloor.</p>
+          <div class="cta-row"><a class="btn" href="#" onclick="window.print()">Seite drucken/als PDF sichern</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2025 Rhino Innovators • Design & Umsetzung: Adrian Muff • Stack: Rhino • VisualARQ • Grasshopper • OpenBIM</div>
+  </footer>
+</body>
+</html>

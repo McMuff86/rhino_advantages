@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Marine design placeholder</title>
+  <desc id="desc">Abstract placeholder representing yacht/marine design</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <path d="M100 560 C 260 520, 420 520, 600 560 C 820 610, 960 610, 1100 560" fill="none" stroke="url(#g)" stroke-width="14" opacity="0.8"/>
+  <path d="M220 500 C 380 430, 520 430, 700 500" fill="none" stroke="#5ee1ff" stroke-width="6" opacity="0.35"/>
+  <text x="600" y="620" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="50" fill="#e9eefc">Marine & Product Design</text>
+</svg>
+

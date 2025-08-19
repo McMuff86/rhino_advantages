@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">DFAB House placeholder</title>
+  <desc id="desc">Abstract gradient background with DFAB House label</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <circle cx="250" cy="180" r="220" fill="url(#g)" fill-opacity="0.35"/>
+  <circle cx="980" cy="120" r="260" fill="url(#g)" fill-opacity="0.28"/>
+  <rect x="140" y="360" width="920" height="260" rx="28" fill="#0f1526" stroke="#1d2840"/>
+  <text x="600" y="500" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="64" fill="#e9eefc">DFAB House</text>
+  <text x="600" y="550" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="28" fill="#9fb0d6">ETH / NCCR Digital Fabrication</text>
+</svg>
+

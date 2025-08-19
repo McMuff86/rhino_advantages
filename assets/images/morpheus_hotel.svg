@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Morpheus Hotel placeholder</title>
+  <desc id="desc">Abstract placeholder with brand gradient and label</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <rect x="120" y="160" width="960" height="480" rx="24" fill="#0f1526" stroke="#1d2840"/>
+  <path d="M160 260 C 260 120, 420 120, 520 260 S 820 400, 940 260" fill="none" stroke="url(#g)" stroke-width="16" opacity="0.8"/>
+  <path d="M160 380 C 260 240, 420 240, 520 380 S 820 520, 940 380" fill="none" stroke="#5ee1ff" stroke-width="6" opacity="0.35"/>
+  <text x="600" y="520" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="56" fill="#e9eefc">Morpheus Hotel</text>
+  <text x="600" y="565" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="26" fill="#9fb0d6">Zaha Hadid Architects</text>
+</svg>
+

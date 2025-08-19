@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">The Smile CLT pavilion placeholder</title>
+  <desc id="desc">Abstract placeholder representing The Smile CLT pavilion</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <rect x="120" y="260" width="960" height="240" rx="40" fill="#0f1526" stroke="#1d2840"/>
+  <path d="M160 320 C 360 480, 840 480, 1040 320" fill="none" stroke="url(#g)" stroke-width="18" opacity="0.8"/>
+  <text x="600" y="570" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="50" fill="#e9eefc">The Smile — CLT</text>
+</svg>
+
